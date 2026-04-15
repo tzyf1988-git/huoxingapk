@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="20.0dp" android:paddingTop="20.0dp" android:paddingRight="20.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/endTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="到期时间" />
+        <Switch android:textSize="16.0sp" android:id="@id/gpsSwitch" android:paddingTop="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="开启定位修改" />
+        <RadioGroup android:id="@id/gpsGroup" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/gpsMsg" android:paddingTop="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <Button android:id="@id/mGps" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="地图选点" android:layout_weight="1.0" android:layout_marginEnd="2.0dp" />
+                <Button android:id="@id/mEditGps" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="手动编辑" android:layout_weight="1.0" android:layout_marginStart="1.0dp" android:layout_marginEnd="1.0dp" />
+                <Button android:id="@id/mHisGps" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="历史记录" android:layout_weight="1.0" android:layout_marginStart="2.0dp" />
+            </LinearLayout>
+        </RadioGroup>
+        <Switch android:textSize="16.0sp" android:id="@id/picSwitch" android:paddingTop="16.0sp" android:paddingBottom="6.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="打卡照片替换" />
+        <RadioGroup android:id="@id/picGroup" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/picTextview" android:paddingTop="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ImageView android:id="@id/picImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" android:maxWidth="600.0sp" android:maxHeight="600.0sp" />
+            <Button android:id="@id/picButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="选择图片" />
+        </RadioGroup>
+        <Switch android:textSize="16.0sp" android:id="@id/wifiSwitch" android:paddingTop="16.0sp" android:paddingBottom="6.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="开启wifi模拟" />
+        <RadioGroup android:id="@id/wifiGroup" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/wifiText" android:paddingTop="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="horizontal" android:paddingTop="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <Button android:id="@id/wifiBtn" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="获取当前" android:layout_weight="1.0" android:layout_marginEnd="2.0dp" />
+                <Button android:id="@id/editWifiBtn" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="手动编辑" android:layout_weight="1.0" android:layout_marginStart="1.0dp" android:layout_marginEnd="1.0dp" />
+                <Button android:id="@id/hisWifiBtn" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="历史记录" android:layout_weight="1.0" android:layout_marginStart="2.0dp" />
+            </LinearLayout>
+        </RadioGroup>
+        <Switch android:textSize="16.0sp" android:id="@id/waterSwitch" android:paddingTop="16.0sp" android:paddingBottom="6.0sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="其它设置" />
+        <RadioGroup android:id="@id/waterGroup" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <CheckBox android:id="@id/waterCheck" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="隐藏水印背景" />
+        </RadioGroup>
+    </LinearLayout>
+</ScrollView>

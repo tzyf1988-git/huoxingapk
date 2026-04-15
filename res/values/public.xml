@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <public type="id" name="BSSID_Edit" id="0x7f010000" />
+    <public type="id" name="MAC_Edit" id="0x7f010001" />
+    <public type="id" name="SSID_Edit" id="0x7f010002" />
+    <public type="id" name="adressEdit" id="0x7f010003" />
+    <public type="id" name="editWifiBtn" id="0x7f010004" />
+    <public type="id" name="endTime" id="0x7f010005" />
+    <public type="id" name="gpsGroup" id="0x7f010006" />
+    <public type="id" name="gpsMsg" id="0x7f010007" />
+    <public type="id" name="gpsSwitch" id="0x7f010008" />
+    <public type="id" name="gps_msg" id="0x7f010009" />
+    <public type="id" name="gps_title" id="0x7f01000a" />
+    <public type="id" name="gps_title_sub" id="0x7f01000b" />
+    <public type="id" name="hisWifiBtn" id="0x7f01000c" />
+    <public type="id" name="latEdit" id="0x7f01000d" />
+    <public type="id" name="longEdit" id="0x7f01000e" />
+    <public type="id" name="mEditGps" id="0x7f01000f" />
+    <public type="id" name="mGps" id="0x7f010010" />
+    <public type="id" name="mHisGps" id="0x7f010011" />
+    <public type="id" name="nameEdit" id="0x7f010012" />
+    <public type="id" name="picButton" id="0x7f010013" />
+    <public type="id" name="picGroup" id="0x7f010014" />
+    <public type="id" name="picImageView" id="0x7f010015" />
+    <public type="id" name="picSwitch" id="0x7f010016" />
+    <public type="id" name="picTextview" id="0x7f010017" />
+    <public type="id" name="waterCheck" id="0x7f010018" />
+    <public type="id" name="waterGroup" id="0x7f010019" />
+    <public type="id" name="waterSwitch" id="0x7f01001a" />
+    <public type="id" name="wifiBtn" id="0x7f01001b" />
+    <public type="id" name="wifiGroup" id="0x7f01001c" />
+    <public type="id" name="wifiSwitch" id="0x7f01001d" />
+    <public type="id" name="wifiText" id="0x7f01001e" />
+    <public type="id" name="wifi_title" id="0x7f01001f" />
+    <public type="id" name="wifi_title_sub" id="0x7f010020" />
+    <public type="layout" name="gps_edit" id="0x7f020000" />
+    <public type="layout" name="gps_item_history" id="0x7f020001" />
+    <public type="layout" name="setting" id="0x7f020002" />
+    <public type="layout" name="wifi_edit" id="0x7f020003" />
+    <public type="layout" name="wifi_item_history" id="0x7f020004" />
+    <public type="mipmap" name="ic_launcher" id="0x7f030000" />
+    <public type="string" name="identifier_hiad_str_2" id="0x7f040000" />
+    <public type="string" name="identifier_hiad_str_3" id="0x7f040001" />
+</resources>

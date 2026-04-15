@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <id name="BSSID_Edit" />
+    <id name="MAC_Edit" />
+    <id name="SSID_Edit" />
+    <id name="adressEdit" />
+    <id name="editWifiBtn" />
+    <id name="endTime" />
+    <id name="gpsGroup" />
+    <id name="gpsMsg" />
+    <id name="gpsSwitch" />
+    <id name="gps_msg" />
+    <id name="gps_title" />
+    <id name="gps_title_sub" />
+    <id name="hisWifiBtn" />
+    <id name="latEdit" />
+    <id name="longEdit" />
+    <id name="mEditGps" />
+    <id name="mGps" />
+    <id name="mHisGps" />
+    <id name="nameEdit" />
+    <id name="picButton" />
+    <id name="picGroup" />
+    <id name="picImageView" />
+    <id name="picSwitch" />
+    <id name="picTextview" />
+    <id name="waterCheck" />
+    <id name="waterGroup" />
+    <id name="waterSwitch" />
+    <id name="wifiBtn" />
+    <id name="wifiGroup" />
+    <id name="wifiSwitch" />
+    <id name="wifiText" />
+    <id name="wifi_title" />
+    <id name="wifi_title_sub" />
+</resources>

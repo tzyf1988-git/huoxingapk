@@ -1,0 +1,17 @@
+version: 3.0.1
+apkFileName: com.huoxingbox.app (2).apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 28
+  targetSdkVersion: 36
+versionInfo:
+  versionCode: 1
+  versionName: 1.0
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- so
+- webp

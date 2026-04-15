@@ -1,0 +1,83 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA-256-Digest: ay9ozFALBnpFO45fjeuP1Gfot3KwIbbfRWHobKsd0DQ=
+
+Name: META-INF/com/android/build/gradle/app-metadata.properties
+SHA-256-Digest: pM3kaHlttbuIw8t7wCpakU4hPP4x95ukNso0u+Uv5uo=
+
+Name: META-INF/version-control-info.textproto
+SHA-256-Digest: ONN3r6drY2Tlv1Uc9P/sGogaRhAqAEf1I/vxSODfaSg=
+
+Name: assets/libSecShellProtect.b
+SHA-256-Digest: 0x7Cy4CU6WPKZ1rkkqzKZwmJc0H5yd1kcYvp+fKVrS0=
+
+Name: assets/xposed_init
+SHA-256-Digest: UcYooaEjJkHzCY8QP4+w8f4BnXYlmfq17QL+e5hMB3I=
+
+Name: classes.dex
+SHA-256-Digest: sHWY4DYNBCwFJubIluOC5yELbEVMl184cHCtI2rRAXI=
+
+Name: kotlin/annotation/annotation.kotlin_builtins
+SHA-256-Digest: X3XUNS5DJmSyojXEcrmRz4g2XHP1/LXh+cwsvktBCr4=
+
+Name: kotlin/collections/collections.kotlin_builtins
+SHA-256-Digest: DmVOA6OOEZ3g9NEWM3Eb1X4eixqHbtp0qQEAoqbn2qQ=
+
+Name: kotlin/concurrent/atomics/atomics.kotlin_builtins
+SHA-256-Digest: lVA1UnOT0WWiLaTLnZkvQrSjC28HCRjz4rHyZ4+DzJ0=
+
+Name: kotlin/coroutines/coroutines.kotlin_builtins
+SHA-256-Digest: mKs6PBj8sjdSjdY/pImBXFg+HWwT3r0qJ6xtdMz4cXs=
+
+Name: kotlin/internal/internal.kotlin_builtins
+SHA-256-Digest: ZHEvlIQOaz+BI/Ui8y0IxG8IPYfDEqdJAffAAiTed14=
+
+Name: kotlin/kotlin.kotlin_builtins
+SHA-256-Digest: xCQCFbwg5xsBzGK0Pt69AnSbMknX2qjn8dwVFPBkwnQ=
+
+Name: kotlin/ranges/ranges.kotlin_builtins
+SHA-256-Digest: +dNbg2zLU4CAOqtebHbXCLFTb8bILycYXoz/WROCThw=
+
+Name: kotlin/reflect/reflect.kotlin_builtins
+SHA-256-Digest: I+y8fLs1TzG6N6G+F5PTu1PADJLNzzhndZ0J2Tih18M=
+
+Name: lib/arm64-v8a/libSecShellProtect.so
+SHA-256-Digest: ZiRzb3T/+CETPVDNJTl33YMt02m6PKPu/D5Qm+GIR4E=
+
+Name: lib/arm64-v8a/libSecShellProtect_x64.so
+SHA-256-Digest: HYlwEijroDwpSQRsRmNxrshTue8n2lSsYkLj5gmdjfU=
+
+Name: lib/armeabi/libSecShellProtect.so
+SHA-256-Digest: cQCQ1KT/V/BqdPuSHEokqtOUNiWq/4xQBNq7KqTVFJQ=
+
+Name: lib/armeabi/libSecShellProtect_x86.so
+SHA-256-Digest: 5Ejd+pvflAwYe+MiuLkwicRZCqqbIfpP3Tqa2+M1jOw=
+
+Name: r_styles.ini
+SHA-256-Digest: rf4KptJxY6j/T1QZTlO4RVMt8URTwe4hr04IX8No7HU=
+
+Name: r_values.ini
+SHA-256-Digest: BKsfPJSv3JczMVCNVHDkuR+j70COGYohBbDxZDr6XQE=
+
+Name: res/7r.xml
+SHA-256-Digest: iQ6hJSECwXZ+TClMABfAvK9tKmmFQJCE7TU+qpLUCxc=
+
+Name: res/8W.xml
+SHA-256-Digest: dhGw5MGx6U+/BNAwIwFOGBLukM3Yq1Q2VX25cbnwAe4=
+
+Name: res/GA.xml
+SHA-256-Digest: 8zo7x/uRvOXgyFW3JTb4U804ImGWGC4e/ouMKp/iBSY=
+
+Name: res/hU.webp
+SHA-256-Digest: AKg1v3baD3Yu45mQ6o17HfWrP41UcR+s86FY43qmQV4=
+
+Name: res/iP.xml
+SHA-256-Digest: DpJZEIPQWrVtCA2YQtCq8JJc/NYWIK51WEwCsc0H7QQ=
+
+Name: res/jY.xml
+SHA-256-Digest: zdqsnOB0lLYhRBr78xiavqB2QJ5DtCibqZfIldwzG1s=
+
+Name: resources.arsc
+SHA-256-Digest: 7zHuxLclA78pED0+nqTnLeuXfxXMjE6KchZHVzau5d0=
+
